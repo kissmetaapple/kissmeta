@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kiss Meta | Artist Portfolio</title>
+
+<style>
+body{
+  margin:0;
+  background:#070707;
+  color:#ffffff;
+  font-family: "Century Gothic", Arial, sans-serif;
+  overflow:hidden;
+  scroll-behavior: smooth;
+}
+
+/* HERO PAGE */
+.hero{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:#070707;
+  z-index:10;
+  transition: opacity 1s ease;
+}
+
+.hero h1{
+  font-family:"Century Gothic", Arial, sans-serif;
+  font-style:italic;
+  font-weight:normal;
+  font-size:96px;
+  letter-spacing:6px;
+  color:#ffffff;
+  margin:0;
+}
+
+.button{
+  margin-top:50px;
+  padding:20px 50px;
+  border:1px solid #ffffff;
+  color:#ffffff;
+  text-decoration:none;
+  font-size:18px;
+  transition:.3s;
+}
+
+.button:hover{
+  background:white;
+  color:black;
+  cursor:pointer;
+}
+
+/* FADE OVERLAY */
+#fadeOverlay{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:black;
+  opacity:0;
+  pointer-events:none;
+  z-index:20;
+  transition: opacity 1s ease;
+}
+
+/* MAIN SITE CONTENT */
+#mainContent{
+  display:none;
+  overflow:auto;
+}
+
+/* SECTIONS */
+section{
+  padding:80px 15%;
+}
+
+h2{
+  font-weight:normal;
+  letter-spacing:2px;
+}
+
+/* CARD */
+.card{
+  border:1px solid #ffffff33;
+  padding:25px;
+  margin:20px 0;
+  border-radius:0;
+  background:#0b0b0b;
+  transition:0.3s;
+}
+
+.card:hover{
+  opacity:1; /* No hover effect */
+  box-shadow:none;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+/* CONTACT */
+.contact a{
+  display:block;
+  color:#ffffff;
+  margin:10px 0;
+  text-decoration:none;
+}
+
+.contact a:hover{
+  opacity:0.6;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:40px;
+  opacity:.5;
+  font-size:14px;
+}
+
+a.card-link{
+  text-decoration:none;
+  color: inherit;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO PAGE / Door -->
+<div class="hero" id="heroPage">
+  <h1>KISS META</h1>
+  <a class="button" id="enterButton">Enter</a>
+</div>
+
+<!-- BLACK FADE OVERLAY -->
+<div id="fadeOverlay"></div>
+
+<!-- HIDDEN SPOTIFY PLAYER -->
+<iframe id="spotifyPlayer" 
+  src="https://open.spotify.com/embed/track/4iGIRaHwcpY7F9cm537G73?utm_source=generator&autoplay=1" 
+  width="0" height="0" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+</iframe>
+
+<!-- MAIN SITE CONTENT -->
+<div id="mainContent">
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>Who is Kiss Meta?</h2>
+    <div class="card">
+      <p>
+        Messiah Plaza, well known as Kiss Meta, is an Atlanta-based producer, artist, and DJ whose music moves between hypnotic psychedelia and jagged electronic beats. Since emerging in the underground scene, he has fused ethereal textures with raw, pulsing rhythms, creating tracks that feel cinematic and chaotic at once.
+        <br><br>
+        His debut EP <strong>Boundless</strong> (2020) carved a path through shadowy electronic landscapes, while <strong>The Mystical Love Continuum</strong> (2022) expanded his sound into a labyrinth of digital distortion and mystical ambience. In 2024, <strong>Spooky Action At A Distance</strong> explored darker, more experimental territory, blending acid-tinged synths with relentless techno drive.
+        <br><br>
+        Live, Kiss Meta transforms the stage into a spectral environment, guiding audiences through visceral, otherworldly soundscapes. His aesthetic mirrors the intensity of his releases, a collision of the ethereal and the underground, a heartbeat pulsing through the night.
+        <br><br>
+        His work explores mysticism, emotion, and futuristic soundscapes while bridging experimental music with techno-driven rhythm.
+      </p>
+    </div>
+  </section>
+
+  <!-- MUSIC -->
+  <section id="music">
+    <h2>Music</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Albums Released</h3>
+      </div>
+
+      <!-- Boundless -->
+      <a href="https://open.spotify.com/album/510BtgY4bs0oSXFhYjL0jq?si=ctoNZn4-RCGiXRNp3qzSTg" target="_blank" class="card-link">
+        <div class="card"><h3>Boundless</h3><p>EP • 2020</p></div>
+      </a>
+
+      <!-- The Mystical Love Continuum -->
+      <a href="https://open.spotify.com/album/7DRBmUkAqQNBWsIivBxI4d?si=3T857I7BSaGExvrk7A5qcA" target="_blank" class="card-link">
+        <div class="card"><h3>The Mystical Love Continuum</h3><p>Album • 2022</p></div>
+      </a>
+
+      <!-- Spooky Action At A Distance -->
+      <a href="https://open.spotify.com/album/2uDUM5YqPxiI7rWT4fIEBd?si=shSs-oZEQlyw-NMHCaQsfg" target="_blank" class="card-link">
+        <div class="card"><h3>Spooky Action At A Distance</h3><p>Album • 2024</p></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- SERVICES & OFFERS -->
+  <section id="services">
+    <h2>Services & Offers</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Artist</h3>
+        <p>Custom music production, sound design, and experimental collaborations tailored to unique artistic visions.</p>
+      </div>
+
+      <div class="card">
+        <h3>Producer</h3>
+        <p>Professional music production for albums, singles, live recordings, and film projects across electronic, techno, and psychedelic genres.</p>
+      </div>
+
+      <div class="card">
+        <h3>Film Production (Music)</h3>
+        <p>Original soundtracks, scoring, and audio design for films, trailers, and visual media to create immersive cinematic experiences.</p>
+      </div>
+
+      <div class="card">
+        <h3>Event Director</h3>
+        <p>Curating immersive events, managing lineups, audiovisual design, and creating unforgettable experiences for audiences.</p>
+      </div>
+
+      <div class="card">
+        <h3>DJ</h3>
+        <p>Live DJ performances with curated sets, mixing electronic, techno, and psychedelic sounds for private and public events.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS & COLLABORATIONS -->
+  <section id="events">
+    <h2>Events & Collaborations</h2>
+    <div class="grid">
+
+      <!-- Curated Events with Instagram link -->
+      <a href="https://www.instagram.com/1brainworld?igsh=MTRtcWxpcmFndjdvNw==" target="_blank" class="card-link">
+        <div class="card">
+          <h3>Curated Events</h3>
+          <p>120+ successful events in Atlanta, showcasing innovative experiences and immersive environments.</p>
+        </div>
+      </a>
+
+      <div class="card">
+        <h3>Event Brands</h3>
+        <p>Founder and collaborator in brands including <strong>BrainWorld</strong> and <strong>AER Syndicate</strong>, producing cutting-edge underground and experiential events.</p>
+      </div>
+
+      <!-- Biggest Event with Instagram link -->
+      <a href="https://www.instagram.com/p/CvdGL7ygd_u/?igsh=c3poZnVxNzNoY3pj" target="_blank" class="card-link">
+        <div class="card">
+          <h3>Biggest Event</h3>
+          <p><strong>BrainWorld 2 Skate Rave 2023</strong> – over 1,200 attendees, a massive fusion of skate culture and rave energy.</p>
+        </div>
+      </a>
+
+      <div class="card">
+        <h3>Most Interesting Event</h3>
+        <p><strong>ATLFW October Fashion Show + Rave</strong> – a unique hybrid event with 350 attendees, blending fashion and immersive electronic music experiences.</p>
+      </div>
+
+      <div class="card">
+        <h3>Notable Collaborations & Lineups</h3>
+        <p>
+          TOMBOGO, HYPEBEAST, You Love Her Coz Shes Dead, Sonny Digital, Raury, Metro Boomin, Air Jordan, Otta Ottie, Pink Flamingo, Twisted Lines, DefineEverythingFuture, MomoCon (2024), Sonic (2025), ETC.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card contact">
+      <a href="mailto:kissmetamusic@gmail.com">Music Inquiries: kissmetamusic@gmail.com</a>
+      <a href="mailto:thekissmeta@gmail.com">Creative Inquiries: thekissmeta@gmail.com</a>
+      <a href="https://instagram.com/kiss_meta" target="_blank">Instagram: @kiss_meta</a>
+      <a href="https://twitter.com/TheKissMeta" target="_blank">Twitter: @TheKissMeta</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© Kiss Meta</p>
+  </footer>
+
+</div>
+
+<script>
+// Portal transition and Spotify autoplay
+document.getElementById('enterButton').addEventListener('click', function(){
+  const hero = document.getElementById('heroPage');
+  const overlay = document.getElementById('fadeOverlay');
+  const main = document.getElementById('mainContent');
+  const player = document.getElementById('spotifyPlayer');
+
+  overlay.style.opacity = 1;
+
+  setTimeout(() => {
+    hero.style.display = 'none';
+    main.style.display = 'block';
+    overlay.style.opacity = 0;
+    document.body.style.overflow = 'auto';
+
+    // attempt to play Spotify track
+    player.contentWindow.postMessage('{"method":"play"}', '*'); 
+  }, 1000);
+});
+</script>
+
+</body>
+</html>
